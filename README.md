@@ -1,45 +1,47 @@
 # Information Age Ethics
 
-my notes and study repo for the information age ethics course (bsc)
+my notes and study repo for information age ethics course  
 original material by eng saja ahmed awad al madhoun
 
-note about credits
-the base material here is 1 credit hour. im taking it as an equivalency course (3 credits total) so the final exam will include extra topics with another instructor at the end of the semester. i will upload the new stuff once we get them.
+## note about credits
+this course material is originally 1 credit hour. im taking it as an equivalency course for 3 credits total. the final exam will cover extra topics with another instructor at the end of the semester and i will upload them here when we take them.
 
-folders
-00-syllabus: course plan and the 5-step decision framework
-01-lectures: slides and my notes from week 1 to 15
-02-assignments: the 5 tasks and my solutions
-03-case-studies: gaza case studies and crisis workshops
-04-assessments: escape room quiz notes and exam prep
-05-extra-topics: extra lectures for the final exam (to be added)
+## folders
+* `00-syllabus` has the course plan and the five step decision framework
+* `01-lectures` has the slides and my notes from week 1 to 15
+* `02-assignments` has the five tasks and my solutions
+* `03-case-studies` has the local case studies and crisis workshops
+* `04-assessments` has the escape room quiz notes and exam prep
+* `05-extra-topics` is for the extra lectures coming later for the final exam
 
-topics
-- ethics vs law vs acm and ieee codes
-- zero day bugs and ransomware ethics
-- data privacy gdpr and tracking
-- ip rights and open source vs closed source
-- ai bias deepfakes and attention economy
+## what we cover
+* ethics and law and acm ieee codes
+* zero day bugs and ransomware
+* data privacy gdpr and tracking
+* open source and closed source software
+* ai bias deepfakes and attention economy
 
-schedule
-w1 intro and displaced persons data case
-w2 professional ethics and hw1 nda
-w3 hacking ethics and hw2 zero day
-w4 cyberattacks and hospital ransomware workshop
-w5 ip and hw3 open vs closed source
-w6 genai bias
-w7 midterm review
-w8 midterm exam
-w9 privacy and hw4 privacy policy audit
-w10 surveillance and tracking lab
-w11 free speech and hw5 content moderation
-w12 digital publishing
-w13 attention economy and social dilemma
-w14 social media impact
-w15 final review
-w16 final exam with the extra topics
+## schedule
+* week 1 intro and displaced persons data case
+* week 2 professional ethics and hw 1 nda
+* week 3 hacking ethics and hw 2 zero day
+* week 4 cyberattacks and hospital ransomware workshop
+* week 5 ip and hw 3 open and closed source
+* week 6 genai bias
+* week 7 midterm review
+* week 8 midterm exam
+* week 9 privacy and hw 4 privacy policy audit
+* week 10 surveillance and tracking lab
+* week 11 free speech and hw 5 content moderation
+* week 12 digital publishing
+* week 13 attention economy and social dilemma
+* week 14 social media impact
+* week 15 final review
+* week 16 final exam with the extra topics
 
+---
 uploaded just for studying and revision. all original slides belong to eng saja ahmed awad al madhoun.
+
 
 ---
 
